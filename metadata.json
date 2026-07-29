@@ -1,0 +1,6 @@
+{
+  "name": "EchoPaths x YGeni Multi-Cloud Sync",
+  "description": "Unified multi-cloud data synchronization platform merging Echo Paths pipeline routing with YGeni AI schema transformation and conflict resolution.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
